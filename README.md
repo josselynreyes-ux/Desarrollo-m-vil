@@ -28,12 +28,13 @@ GET https://dragonball-api.com/api/characters?limit=5
 ```
 
 # Carga Aplicación
+<img width="566" height="920" alt="image" src="https://github.com/user-attachments/assets/0df63836-525b-43e3-bfe3-f54ccdc3dea5" />
 
 
 # Carga Terminal:
 
+<img width="930" height="752" alt="image" src="https://github.com/user-attachments/assets/fd53a2f9-e48c-4772-97dd-520cfb7c6dfd" />
 
-![alt text](image.png)
 
 ## ✨ Funcionalidades
 
