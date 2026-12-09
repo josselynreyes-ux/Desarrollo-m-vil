@@ -1,10 +1,19 @@
 import 'dart:async';
+import 'dart:math';
+
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:sensors_plus/sensors_plus.dart';
 
 import 'game.dart';
 
 void main() {
+  WidgetsFlutterBinding.ensureInitialized();
+
+  SystemChrome.setPreferredOrientations([
+    DeviceOrientation.portraitUp,
+  ]);
+
   runApp(const SpaceEscapeApp());
 }
 
@@ -35,7 +44,10 @@ class _GameScreenState extends State<GameScreen> {
   Timer? timer;
   StreamSubscription<AccelerometerEvent>? sensor;
 
-  double acceleration = 0;
+  double accelerationX = 0;
+  double accelerationY = 0;
+  double neutralY = 0;
+
   bool started = false;
   bool paused = false;
 
@@ -43,57 +55,75 @@ class _GameScreenState extends State<GameScreen> {
   void initState() {
     super.initState();
 
-    // Escuchar el acelerometro del celular.
+    // Leer los ejes X e Y del acelerometro.
     sensor = accelerometerEventStream().listen(
       (event) {
-        acceleration = event.x;
+        accelerationX = event.x;
+        accelerationY = event.y;
       },
       onError: (Object error) {
-        acceleration = 0;
+        accelerationX = 0;
+        accelerationY = neutralY;
       },
     );
 
-    // Actualizar el videojuego.
     timer = Timer.periodic(
       const Duration(milliseconds: 16),
       (_) {
-        if (!mounted ||
-            !started ||
-            paused ||
-            game.gameOver ||
-            game.victory) {
+        if (!mounted || !started || paused) return;
+
+        if ((game.gameOver || game.victory) &&
+            game.hitTime <= 0) {
           return;
         }
 
         setState(() {
-          // Evitar movimientos involuntarios pequenos.
-          if (acceleration.abs() > 0.3) {
-            game.movePlayer(
-              (-acceleration * 0.002).clamp(-0.025, 0.025).toDouble(),
-            );
-          }
+          int previousLives = game.lives;
+
+          double x = accelerationX;
+          double y = accelerationY - neutralY;
+
+          // Evitar movimientos involuntarios.
+          if (x.abs() < 0.3) x = 0;
+          if (y.abs() < 0.3) y = 0;
+
+          double movementX =
+              (-x * 0.002).clamp(-0.025, 0.025).toDouble();
+
+          double movementY =
+              (y * 0.002).clamp(-0.025, 0.025).toDouble();
+
+          game.movePlayer(movementX, movementY);
 
           game.update(0.016);
+
+          // Vibrar cuando se pierde una vida.
+          if (game.lives < previousLives) {
+            HapticFeedback.heavyImpact();
+          }
         });
       },
     );
   }
 
-  // Iniciar o reiniciar la partida.
   void startGame() {
     setState(() {
       game.restart();
+
+      // Calibrar la posicion vertical del celular.
+      neutralY = accelerationY;
+
       started = true;
       paused = false;
     });
   }
 
-  // Controles manuales para probar en computadora.
-  void move(double direction) {
+  // Movimiento manual para pruebas.
+  void move(double x, double y) {
     if (!started || paused) return;
 
     setState(() {
-      game.movePlayer(direction);
+      game.movePlayer(x, y);
     });
   }
 
@@ -108,7 +138,6 @@ class _GameScreenState extends State<GameScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: const Color(0xFF101525),
-
       appBar: AppBar(
         backgroundColor: const Color(0xFF101525),
         centerTitle: true,
@@ -124,23 +153,21 @@ class _GameScreenState extends State<GameScreen> {
             icon: Icon(
               paused ? Icons.play_arrow : Icons.pause,
             ),
-            onPressed: started &&
-                    !game.gameOver &&
-                    !game.victory
-                ? () {
-                    setState(() {
-                      paused = !paused;
-                    });
-                  }
-                : null,
+            onPressed:
+                started && !game.gameOver && !game.victory
+                    ? () {
+                        setState(() {
+                          paused = !paused;
+                        });
+                      }
+                    : null,
           ),
         ],
       ),
-
       body: SafeArea(
         child: Column(
           children: [
-            // Puntuacion, nivel y vidas.
+            // Puntos, nivel y vidas.
             Padding(
               padding: const EdgeInsets.all(16),
               child: Row(
@@ -166,7 +193,6 @@ class _GameScreenState extends State<GameScreen> {
                       ),
                     ],
                   ),
-
                   Row(
                     children: List.generate(
                       3,
@@ -183,7 +209,7 @@ class _GameScreenState extends State<GameScreen> {
               ),
             ),
 
-            // Escenario del videojuego.
+            // Escenario.
             Expanded(
               child: Container(
                 margin: const EdgeInsets.symmetric(
@@ -192,7 +218,10 @@ class _GameScreenState extends State<GameScreen> {
                 decoration: BoxDecoration(
                   color: const Color(0xFF080D19),
                   border: Border.all(
-                    color: Colors.blueGrey,
+                    color: game.hitTime > 0
+                        ? Colors.redAccent
+                        : Colors.blueGrey,
+                    width: game.hitTime > 0 ? 3 : 1,
                   ),
                   borderRadius: BorderRadius.circular(10),
                 ),
@@ -205,18 +234,35 @@ class _GameScreenState extends State<GameScreen> {
                         painter: SpacePainter(game),
                       ),
 
-                      // Pantalla inicial.
+                      // Mensaje de impacto.
+                      if (game.hitTime > 0)
+                        const Positioned(
+                          top: 20,
+                          left: 0,
+                          right: 0,
+                          child: Center(
+                            child: Text(
+                              '-1 VIDA',
+                              style: TextStyle(
+                                color: Colors.redAccent,
+                                fontSize: 24,
+                                fontWeight: FontWeight.bold,
+                              ),
+                            ),
+                          ),
+                        ),
+
                       if (!started)
                         message(
                           'SPACE ESCAPE',
                           'Recoge estrellas y evita meteoritos.\n'
-                              'Inclina tu celular para moverte.\n'
+                              'Inclina el celular en las cuatro '
+                              'direcciones.\n'
                               'Alcanza 200 puntos para ganar.',
                           'JUGAR',
                           startGame,
                         ),
 
-                      // Pantalla de pausa.
                       if (paused)
                         message(
                           'PAUSA',
@@ -229,16 +275,14 @@ class _GameScreenState extends State<GameScreen> {
                           },
                         ),
 
-                      // Pantalla de derrota.
-                      if (game.gameOver)
+                      if (game.gameOver && game.hitTime <= 0)
                         message(
                           'GAME OVER',
-                          'Puntuacion: ${game.score}',
+                          'Puntuación: ${game.score}',
                           'REINTENTAR',
                           startGame,
                         ),
 
-                      // Pantalla de victoria.
                       if (game.victory)
                         message(
                           '¡VICTORIA!',
@@ -252,29 +296,28 @@ class _GameScreenState extends State<GameScreen> {
               ),
             ),
 
-            // Botones de movimiento manual.
+            // Cuatro botones de movimiento.
             Padding(
               padding: const EdgeInsets.all(12),
               child: Row(
+                mainAxisAlignment:
+                    MainAxisAlignment.spaceEvenly,
                 children: [
-                  Expanded(
-                    child: ElevatedButton(
-                      onPressed: () => move(-0.07),
-                      child: const Icon(
-                        Icons.arrow_back,
-                      ),
-                    ),
+                  controlButton(
+                    Icons.arrow_back,
+                    () => move(-0.07, 0),
                   ),
-
-                  const SizedBox(width: 15),
-
-                  Expanded(
-                    child: ElevatedButton(
-                      onPressed: () => move(0.07),
-                      child: const Icon(
-                        Icons.arrow_forward,
-                      ),
-                    ),
+                  controlButton(
+                    Icons.arrow_upward,
+                    () => move(0, -0.07),
+                  ),
+                  controlButton(
+                    Icons.arrow_downward,
+                    () => move(0, 0.07),
+                  ),
+                  controlButton(
+                    Icons.arrow_forward,
+                    () => move(0.07, 0),
                   ),
                 ],
               ),
@@ -297,7 +340,16 @@ class _GameScreenState extends State<GameScreen> {
     );
   }
 
-  // Mensajes de inicio, pausa, victoria y derrota.
+  Widget controlButton(
+    IconData icon,
+    VoidCallback action,
+  ) {
+    return ElevatedButton(
+      onPressed: action,
+      child: Icon(icon),
+    );
+  }
+
   Widget message(
     String title,
     String description,
@@ -317,9 +369,7 @@ class _GameScreenState extends State<GameScreen> {
                 color: Colors.cyanAccent,
                 size: 65,
               ),
-
               const SizedBox(height: 20),
-
               Text(
                 title,
                 textAlign: TextAlign.center,
@@ -329,17 +379,13 @@ class _GameScreenState extends State<GameScreen> {
                   color: Colors.cyanAccent,
                 ),
               ),
-
               const SizedBox(height: 15),
-
               Text(
                 description,
                 textAlign: TextAlign.center,
                 style: const TextStyle(fontSize: 16),
               ),
-
               const SizedBox(height: 25),
-
               ElevatedButton(
                 onPressed: action,
                 style: ElevatedButton.styleFrom(
@@ -356,7 +402,7 @@ class _GameScreenState extends State<GameScreen> {
   }
 }
 
-// Dibujar los elementos del videojuego.
+// Dibujar los elementos del juego.
 class SpacePainter extends CustomPainter {
   final Game game;
 
@@ -366,7 +412,7 @@ class SpacePainter extends CustomPainter {
   void paint(Canvas canvas, Size size) {
     final paint = Paint();
 
-    // Fondo de estrellas pequenas.
+    // Fondo espacial.
     paint.color = Colors.white38;
 
     for (int i = 0; i < 50; i++) {
@@ -380,7 +426,7 @@ class SpacePainter extends CustomPainter {
       );
     }
 
-    // Dibujar estrellas y meteoritos.
+    // Estrellas y meteoritos.
     for (final object in game.objects) {
       double x = object.x * size.width;
       double y = object.y * size.height;
@@ -403,7 +449,7 @@ class SpacePainter extends CustomPainter {
 
         canvas.drawPath(star, paint);
       } else {
-        // Meteorito.
+        // Meteorito gris.
         paint.color = Colors.grey;
 
         canvas.drawCircle(
@@ -428,12 +474,60 @@ class SpacePainter extends CustomPainter {
       }
     }
 
-    // Posicion de la nave.
+    // Posicion horizontal y vertical de la nave.
     double playerX = game.playerX * size.width;
-    double playerY = size.height * 0.90;
+    double playerY = game.playerY * size.height;
 
-    // Dibujar la nave.
-    paint.color = Colors.cyanAccent;
+    // Efecto de explosion.
+    if (game.hitTime > 0) {
+      double progress = 1 - game.hitTime / 0.8;
+      double radius = 20 + progress * 45;
+
+      paint.color = Colors.redAccent.withAlpha(45);
+
+      canvas.drawCircle(
+        Offset(playerX, playerY),
+        radius,
+        paint,
+      );
+
+      paint.color = Colors.orangeAccent;
+      paint.style = PaintingStyle.stroke;
+      paint.strokeWidth = 3;
+
+      canvas.drawCircle(
+        Offset(playerX, playerY),
+        radius,
+        paint,
+      );
+
+      // Particulas de la explosion.
+      for (int i = 0; i < 12; i++) {
+        double angle = i * pi / 6;
+
+        canvas.drawLine(
+          Offset(
+            playerX + cos(angle) * radius,
+            playerY + sin(angle) * radius,
+          ),
+          Offset(
+            playerX + cos(angle) * (radius + 9),
+            playerY + sin(angle) * (radius + 9),
+          ),
+          paint,
+        );
+      }
+
+      paint.style = PaintingStyle.fill;
+    }
+
+    // La nave cambia de color al recibir dano.
+    bool flashing =
+        game.hitTime > 0 &&
+        (game.hitTime * 12).floor().isEven;
+
+    paint.color =
+        flashing ? Colors.redAccent : Colors.cyanAccent;
 
     final ship = Path()
       ..moveTo(playerX, playerY - 20)

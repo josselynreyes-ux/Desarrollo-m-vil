@@ -21,13 +21,7 @@ void main() {
   test('Atrapar una estrella suma puntos', () {
     final game = Game();
 
-    game.objects.add(
-      SpaceObject(
-        x: game.playerX,
-        y: 0.90,
-        isStar: true,
-      ),
-    );
+    game.objects.add(SpaceObject(x: game.playerX, y: 0.90, isStar: true));
 
     game.update(0);
 
@@ -37,13 +31,7 @@ void main() {
   test('Un meteorito quita una vida', () {
     final game = Game();
 
-    game.objects.add(
-      SpaceObject(
-        x: game.playerX,
-        y: 0.90,
-        isStar: false,
-      ),
-    );
+    game.objects.add(SpaceObject(x: game.playerX, y: 0.90, isStar: false));
 
     game.update(0);
 
