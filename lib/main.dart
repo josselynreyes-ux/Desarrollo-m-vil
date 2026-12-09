@@ -10,9 +10,7 @@ import 'game.dart';
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
 
-  SystemChrome.setPreferredOrientations([
-    DeviceOrientation.portraitUp,
-  ]);
+  SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
 
   runApp(const SpaceEscapeApp());
 }
@@ -67,43 +65,37 @@ class _GameScreenState extends State<GameScreen> {
       },
     );
 
-    timer = Timer.periodic(
-      const Duration(milliseconds: 16),
-      (_) {
-        if (!mounted || !started || paused) return;
+    timer = Timer.periodic(const Duration(milliseconds: 16), (_) {
+      if (!mounted || !started || paused) return;
 
-        if ((game.gameOver || game.victory) &&
-            game.hitTime <= 0) {
-          return;
+      if ((game.gameOver || game.victory) && game.hitTime <= 0) {
+        return;
+      }
+
+      setState(() {
+        int previousLives = game.lives;
+
+        double x = accelerationX;
+        double y = accelerationY - neutralY;
+
+        // Evitar movimientos involuntarios.
+        if (x.abs() < 0.3) x = 0;
+        if (y.abs() < 0.3) y = 0;
+
+        double movementX = (-x * 0.002).clamp(-0.025, 0.025).toDouble();
+
+        double movementY = (y * 0.002).clamp(-0.025, 0.025).toDouble();
+
+        game.movePlayer(movementX, movementY);
+
+        game.update(0.016);
+
+        // Vibrar cuando se pierde una vida.
+        if (game.lives < previousLives) {
+          HapticFeedback.heavyImpact();
         }
-
-        setState(() {
-          int previousLives = game.lives;
-
-          double x = accelerationX;
-          double y = accelerationY - neutralY;
-
-          // Evitar movimientos involuntarios.
-          if (x.abs() < 0.3) x = 0;
-          if (y.abs() < 0.3) y = 0;
-
-          double movementX =
-              (-x * 0.002).clamp(-0.025, 0.025).toDouble();
-
-          double movementY =
-              (y * 0.002).clamp(-0.025, 0.025).toDouble();
-
-          game.movePlayer(movementX, movementY);
-
-          game.update(0.016);
-
-          // Vibrar cuando se pierde una vida.
-          if (game.lives < previousLives) {
-            HapticFeedback.heavyImpact();
-          }
-        });
-      },
-    );
+      });
+    });
   }
 
   void startGame() {
@@ -143,24 +135,18 @@ class _GameScreenState extends State<GameScreen> {
         centerTitle: true,
         title: const Text(
           'SPACE ESCAPE',
-          style: TextStyle(
-            fontWeight: FontWeight.bold,
-            letterSpacing: 3,
-          ),
+          style: TextStyle(fontWeight: FontWeight.bold, letterSpacing: 3),
         ),
         actions: [
           IconButton(
-            icon: Icon(
-              paused ? Icons.play_arrow : Icons.pause,
-            ),
-            onPressed:
-                started && !game.gameOver && !game.victory
-                    ? () {
-                        setState(() {
-                          paused = !paused;
-                        });
-                      }
-                    : null,
+            icon: Icon(paused ? Icons.play_arrow : Icons.pause),
+            onPressed: started && !game.gameOver && !game.victory
+                ? () {
+                    setState(() {
+                      paused = !paused;
+                    });
+                  }
+                : null,
           ),
         ],
       ),
@@ -171,12 +157,10 @@ class _GameScreenState extends State<GameScreen> {
             Padding(
               padding: const EdgeInsets.all(16),
               child: Row(
-                mainAxisAlignment:
-                    MainAxisAlignment.spaceBetween,
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
                   Column(
-                    crossAxisAlignment:
-                        CrossAxisAlignment.start,
+                    crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
                         'Puntos: ${game.score}',
@@ -187,9 +171,7 @@ class _GameScreenState extends State<GameScreen> {
                       ),
                       Text(
                         'Nivel: ${game.level}',
-                        style: const TextStyle(
-                          color: Colors.cyanAccent,
-                        ),
+                        style: const TextStyle(color: Colors.cyanAccent),
                       ),
                     ],
                   ),
@@ -212,9 +194,7 @@ class _GameScreenState extends State<GameScreen> {
             // Escenario.
             Expanded(
               child: Container(
-                margin: const EdgeInsets.symmetric(
-                  horizontal: 12,
-                ),
+                margin: const EdgeInsets.symmetric(horizontal: 12),
                 decoration: BoxDecoration(
                   color: const Color(0xFF080D19),
                   border: Border.all(
@@ -230,9 +210,7 @@ class _GameScreenState extends State<GameScreen> {
                   child: Stack(
                     fit: StackFit.expand,
                     children: [
-                      CustomPaint(
-                        painter: SpacePainter(game),
-                      ),
+                      CustomPaint(painter: SpacePainter(game)),
 
                       // Mensaje de impacto.
                       if (game.hitTime > 0)
@@ -264,16 +242,11 @@ class _GameScreenState extends State<GameScreen> {
                         ),
 
                       if (paused)
-                        message(
-                          'PAUSA',
-                          'Partida pausada',
-                          'CONTINUAR',
-                          () {
-                            setState(() {
-                              paused = false;
-                            });
-                          },
-                        ),
+                        message('PAUSA', 'Partida pausada', 'CONTINUAR', () {
+                          setState(() {
+                            paused = false;
+                          });
+                        }),
 
                       if (game.gameOver && game.hitTime <= 0)
                         message(
@@ -300,25 +273,12 @@ class _GameScreenState extends State<GameScreen> {
             Padding(
               padding: const EdgeInsets.all(12),
               child: Row(
-                mainAxisAlignment:
-                    MainAxisAlignment.spaceEvenly,
+                mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                 children: [
-                  controlButton(
-                    Icons.arrow_back,
-                    () => move(-0.07, 0),
-                  ),
-                  controlButton(
-                    Icons.arrow_upward,
-                    () => move(0, -0.07),
-                  ),
-                  controlButton(
-                    Icons.arrow_downward,
-                    () => move(0, 0.07),
-                  ),
-                  controlButton(
-                    Icons.arrow_forward,
-                    () => move(0.07, 0),
-                  ),
+                  controlButton(Icons.arrow_back, () => move(-0.07, 0)),
+                  controlButton(Icons.arrow_upward, () => move(0, -0.07)),
+                  controlButton(Icons.arrow_downward, () => move(0, 0.07)),
+                  controlButton(Icons.arrow_forward, () => move(0.07, 0)),
                 ],
               ),
             ),
@@ -328,10 +288,7 @@ class _GameScreenState extends State<GameScreen> {
               child: Text(
                 'Inclina tu celular para mover la nave',
                 textAlign: TextAlign.center,
-                style: TextStyle(
-                  color: Colors.blueGrey,
-                  fontSize: 13,
-                ),
+                style: TextStyle(color: Colors.blueGrey, fontSize: 13),
               ),
             ),
           ],
@@ -340,14 +297,8 @@ class _GameScreenState extends State<GameScreen> {
     );
   }
 
-  Widget controlButton(
-    IconData icon,
-    VoidCallback action,
-  ) {
-    return ElevatedButton(
-      onPressed: action,
-      child: Icon(icon),
-    );
+  Widget controlButton(IconData icon, VoidCallback action) {
+    return ElevatedButton(onPressed: action, child: Icon(icon));
   }
 
   Widget message(
@@ -419,11 +370,7 @@ class SpacePainter extends CustomPainter {
       double x = ((i * 73) % 100) / 100 * size.width;
       double y = ((i * 37) % 100) / 100 * size.height;
 
-      canvas.drawCircle(
-        Offset(x, y),
-        1.2,
-        paint,
-      );
+      canvas.drawCircle(Offset(x, y), 1.2, paint);
     }
 
     // Estrellas y meteoritos.
@@ -452,25 +399,13 @@ class SpacePainter extends CustomPainter {
         // Meteorito gris.
         paint.color = Colors.grey;
 
-        canvas.drawCircle(
-          Offset(x, y),
-          16,
-          paint,
-        );
+        canvas.drawCircle(Offset(x, y), 16, paint);
 
         paint.color = Colors.blueGrey.shade700;
 
-        canvas.drawCircle(
-          Offset(x - 5, y - 4),
-          5,
-          paint,
-        );
+        canvas.drawCircle(Offset(x - 5, y - 4), 5, paint);
 
-        canvas.drawCircle(
-          Offset(x + 6, y + 5),
-          3,
-          paint,
-        );
+        canvas.drawCircle(Offset(x + 6, y + 5), 3, paint);
       }
     }
 
@@ -485,31 +420,20 @@ class SpacePainter extends CustomPainter {
 
       paint.color = Colors.redAccent.withAlpha(45);
 
-      canvas.drawCircle(
-        Offset(playerX, playerY),
-        radius,
-        paint,
-      );
+      canvas.drawCircle(Offset(playerX, playerY), radius, paint);
 
       paint.color = Colors.orangeAccent;
       paint.style = PaintingStyle.stroke;
       paint.strokeWidth = 3;
 
-      canvas.drawCircle(
-        Offset(playerX, playerY),
-        radius,
-        paint,
-      );
+      canvas.drawCircle(Offset(playerX, playerY), radius, paint);
 
       // Particulas de la explosion.
       for (int i = 0; i < 12; i++) {
         double angle = i * pi / 6;
 
         canvas.drawLine(
-          Offset(
-            playerX + cos(angle) * radius,
-            playerY + sin(angle) * radius,
-          ),
+          Offset(playerX + cos(angle) * radius, playerY + sin(angle) * radius),
           Offset(
             playerX + cos(angle) * (radius + 9),
             playerY + sin(angle) * (radius + 9),
@@ -522,12 +446,9 @@ class SpacePainter extends CustomPainter {
     }
 
     // La nave cambia de color al recibir dano.
-    bool flashing =
-        game.hitTime > 0 &&
-        (game.hitTime * 12).floor().isEven;
+    bool flashing = game.hitTime > 0 && (game.hitTime * 12).floor().isEven;
 
-    paint.color =
-        flashing ? Colors.redAccent : Colors.cyanAccent;
+    paint.color = flashing ? Colors.redAccent : Colors.cyanAccent;
 
     final ship = Path()
       ..moveTo(playerX, playerY - 20)

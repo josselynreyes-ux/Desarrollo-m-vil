@@ -5,11 +5,7 @@ class SpaceObject {
   double y;
   bool isStar;
 
-  SpaceObject({
-    required this.x,
-    required this.y,
-    required this.isStar,
-  });
+  SpaceObject({required this.x, required this.y, required this.isStar});
 }
 
 class Game {
@@ -37,13 +33,9 @@ class Game {
   void movePlayer(double movementX, [double movementY = 0]) {
     if (gameOver || victory) return;
 
-    playerX = (playerX + movementX)
-        .clamp(0.06, 0.94)
-        .toDouble();
+    playerX = (playerX + movementX).clamp(0.06, 0.94).toDouble();
 
-    playerY = (playerY + movementY)
-        .clamp(0.08, 0.90)
-        .toDouble();
+    playerY = (playerY + movementY).clamp(0.08, 0.90).toDouble();
   }
 
   // Crear estrellas y meteoritos.
