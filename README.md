@@ -277,6 +277,16 @@ Para analizar el código fuente:
 flutter analyze
 ```
 
+## 13. Video demostrativo
+
+El video demostrativo presenta el funcionamiento del videojuego en un dispositivo móvil físico, mostrando principalmente el uso del acelerómetro para controlar la nave espacial.
+
+Video: 
+
+https://github.com/user-attachments/assets/d66ce4b8-3733-4db0-8670-980a3ac9e6a4
+
+
+
 ## 14. Conclusiones
 
 El desarrollo de Space Escape permitió aplicar los conocimientos adquiridos sobre programación móvil, integración de sensores físicos, interfaces gráficas y lógica de videojuegos.
