@@ -275,7 +275,7 @@ La ejecución en el dispositivo físico permitió comprobar la detección de sup
 
 ## 11. Video demostrativo
 
-Enlace: [Pendiente de agregar]
+Enlace: https://youtube.com/shorts/aDDqP-2PqVY?feature=share 
 
 ## 12. Conclusiones
 
