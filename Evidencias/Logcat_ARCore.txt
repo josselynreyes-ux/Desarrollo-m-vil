@@ -1,0 +1,439 @@
+--------- beginning of main
+--------- beginning of kernel
+--------- beginning of system
+2026-12-26 21:52:19.796  3974-3974  .kotlin.helloar         com....core.examples.kotlin.helloar  I  Late-enabling -Xcheck:jni
+2026-12-26 21:52:19.830  3974-3974  .kotlin.helloar         com....core.examples.kotlin.helloar  I  Using CollectorTypeCC GC.
+2026-12-26 21:52:19.832  3974-3974  .kotlin.helloar         com....core.examples.kotlin.helloar  W  Unexpected CPU variant for x86: x86_64.
+                                                                                                    Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+2026-12-26 21:52:20.255  3974-3974  re-initialized>         com....core.examples.kotlin.helloar  W  type=1400 audit(0.0:20): avc:  granted  { execute } for  path="/data/data/com.google.ar.core.examples.kotlin.helloar/code_cache/startup_agents/5f6d8015-agent.so" dev="dm-40" ino=155686 scontext=u:r:untrusted_app:s0:c193,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c193,c256,c512,c768 tclass=file app=com.google.ar.core.examples.kotlin.helloar
+2026-12-26 21:52:20.293  3974-3974  .kotlin.helloar         com....core.examples.kotlin.helloar  W  DexFile /data/data/com.google.ar.core.examples.kotlin.helloar/code_cache/.studio/instruments-6c1710de.jar is in boot class path but is not in a known location
+2026-12-26 21:52:20.319  3974-3974  .kotlin.helloar         com....core.examples.kotlin.helloar  W  Redefining intrinsic method java.lang.Thread java.lang.Thread.currentThread(). This may cause the unexpected use of the original definition of java.lang.Thread java.lang.Thread.currentThread()in methods that have already been compiled.
+2026-12-26 21:52:20.319  3974-3974  .kotlin.helloar         com....core.examples.kotlin.helloar  W  Redefining intrinsic method boolean java.lang.Thread.interrupted(). This may cause the unexpected use of the original definition of boolean java.lang.Thread.interrupted()in methods that have already been compiled.
+2026-12-26 21:52:20.329  3974-3974  Compatibil...geReporter com....core.examples.kotlin.helloar  D  Compat change id reported: 171979766; UID 10193; state: ENABLED
+2026-12-26 21:52:20.330  3974-3974  Compatibil...geReporter com....core.examples.kotlin.helloar  D  Compat change id reported: 242716250; UID 10193; state: ENABLED
+2026-12-26 21:52:20.383  3974-3974  ziparchive              com....core.examples.kotlin.helloar  W  Unable to open '/data/app/~~ion-tbwwUYmI1NBjXfCJBw==/com.google.ar.core.examples.kotlin.helloar-Wa8qySReIzTLnsxt9h3D6Q==/base.dm': No such file or directory
+2026-12-26 21:52:20.383  3974-3974  ziparchive              com....core.examples.kotlin.helloar  W  Unable to open '/data/app/~~ion-tbwwUYmI1NBjXfCJBw==/com.google.ar.core.examples.kotlin.helloar-Wa8qySReIzTLnsxt9h3D6Q==/base.dm': No such file or directory
+2026-12-26 21:52:20.571  3974-3974  nativeloader            com....core.examples.kotlin.helloar  D  Configuring clns-6 for other apk /data/app/~~ion-tbwwUYmI1NBjXfCJBw==/com.google.ar.core.examples.kotlin.helloar-Wa8qySReIzTLnsxt9h3D6Q==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~ion-tbwwUYmI1NBjXfCJBw==/com.google.ar.core.examples.kotlin.helloar-Wa8qySReIzTLnsxt9h3D6Q==/lib/x86_64:/data/app/~~ion-tbwwUYmI1NBjXfCJBw==/com.google.ar.core.examples.kotlin.helloar-Wa8qySReIzTLnsxt9h3D6Q==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.ar.core.examples.kotlin.helloar
+2026-12-26 21:52:20.603  3974-3974  GraphicsEnvironment     com....core.examples.kotlin.helloar  V  Currently set values for:
+2026-12-26 21:52:20.603  3974-3974  GraphicsEnvironment     com....core.examples.kotlin.helloar  V    angle_gl_driver_selection_pkgs=[]
+2026-12-26 21:52:20.603  3974-3974  GraphicsEnvironment     com....core.examples.kotlin.helloar  V    angle_gl_driver_selection_values=[]
+2026-12-26 21:52:20.607  3974-3974  GraphicsEnvironment     com....core.examples.kotlin.helloar  V  ANGLE GameManagerService for com.google.ar.core.examples.kotlin.helloar: false
+2026-12-26 21:52:20.607  3974-3974  GraphicsEnvironment     com....core.examples.kotlin.helloar  V  com.google.ar.core.examples.kotlin.helloar is not listed in per-application setting
+2026-12-26 21:52:20.607  3974-3974  GraphicsEnvironment     com....core.examples.kotlin.helloar  V  Neither updatable production driver nor prerelease driver is supported.
+2026-12-26 21:52:20.659  3974-4015  libEGL                  com....core.examples.kotlin.helloar  D  loaded /vendor/lib64/egl/libEGL_emulation.so
+2026-12-26 21:52:20.660  3974-4015  libEGL                  com....core.examples.kotlin.helloar  D  loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+2026-12-26 21:52:20.670  3974-4015  libEGL                  com....core.examples.kotlin.helloar  D  loaded /vendor/lib64/egl/libGLESv2_emulation.so
+2026-12-26 21:52:20.810  3974-3974  .kotlin.helloar         com....core.examples.kotlin.helloar  W  Accessing hidden method Landroid/view/View;->computeFitSystemWindows(Landroid/graphics/Rect;Landroid/graphics/Rect;)Z (unsupported, reflection, allowed)
+2026-12-26 21:52:20.810  3974-3974  .kotlin.helloar         com....core.examples.kotlin.helloar  W  Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (unsupported, reflection, allowed)
+2026-12-26 21:52:21.902  3974-3974  third_part..._create.cc com....core.examples.kotlin.helloar  I  Entering ArSession_createWithFeaturesAndTrace
+2026-12-26 21:52:21.902  3974-3974  third_part..._create.cc com....core.examples.kotlin.helloar  I  ARCore Version: SDK build name: 1.58
+2026-12-26 21:52:21.922  3974-3974  third_part..._create.cc com....core.examples.kotlin.helloar  I  ARCore Version: APK version code: 263130293 from package com.google.ar.core
+2026-12-26 21:52:21.950  3974-3974  nativeloader            com....core.examples.kotlin.helloar  D  Configuring clns-7 for other apk /data/app/~~kaQOSfQYP-oc0ZGZUrYHsg==/com.google.ar.core-zOpnu35XUG3lOxRcus1n3Q==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~kaQOSfQYP-oc0ZGZUrYHsg==/com.google.ar.core-zOpnu35XUG3lOxRcus1n3Q==/lib/x86_64:/data/app/~~kaQOSfQYP-oc0ZGZUrYHsg==/com.google.ar.core-zOpnu35XUG3lOxRcus1n3Q==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+2026-12-26 21:52:21.958  3974-3974  third_part..._create.cc com....core.examples.kotlin.helloar  I  Dynamite load ok.
+2026-12-26 21:52:21.958  3974-3974  third_part..._client.cc com....core.examples.kotlin.helloar  I  Attempting to load native library arcore_c from package com.google.ar.core
+2026-12-26 21:52:22.057  3974-3974  third_part..._client.cc com....core.examples.kotlin.helloar  I  Dynamite::LoadNativeRemoteLibrary handle=-2642021713456483761
+2026-12-26 21:52:22.058  3974-3974  third_part..._create.cc com....core.examples.kotlin.helloar  I  ARCore SDK: dynamite number_of_symbols_loaded=319
+2026-12-26 21:52:22.072  3974-3974  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798339942.070730    3974 session_create_implementation.cc:273] Entering createImplementationWithFeaturesAndSettings. ARCore SDK version: [1.58.262630000].
+2026-12-26 21:52:22.110  3974-3974  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798339942.110688    3974 session_create_implementation.cc:231] AugmentedRegion downsample mode from Phenotype: true
+2026-12-26 21:52:22.121  3974-4051  third_part..._helper.cc com....core.examples.kotlin.helloar  V  JniHelper: attached thread (Called from line 371).
+2026-12-26 21:52:22.214  3974-3974  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798339942.212301    3974 session_create_implementation_shared.cc:2612] min_apk_version_code is: 262630000, phenotype flag of enable_dual_camera_support is: false, phenotype flag of unified_data_source_status is: 2, is_dual_camera_supported based on device profile is: false
+2026-12-26 21:52:22.214  3974-3974  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798339942.214392    3974 session_create_implementation_shared.cc:2623] Settings.camera_stack_option is not specified
+2026-12-26 21:52:22.214  3974-3974  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798339942.214420    3974 session_create_implementation_shared.cc:2696] Datasource will be created with camera_stack_option = kUnifiedMono
+2026-12-26 21:52:22.214  3974-3974  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798339942.214431    3974 android_camera.cc:185] [Live DS] Camera start operation timeout set to 4000 ms.
+2026-12-26 21:52:22.227  3974-3974  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798339942.227874    3974 android_camera.cc:2061] [Live DS] Initializing camera manager.
+2026-12-26 21:52:22.259  3974-3974  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798339942.259248    3974 android_camera.cc:2098] [Live DS] Camera manager initialized successfully with 2 cameras.
+2026-12-26 21:52:22.260  3974-3974  native                  com....core.examples.kotlin.helloar  W  W0000 00:00:1798339942.259342    3974 device_profile_utils.cc:664] No default camera 0 found, live AR sessions may fail.
+2026-12-26 21:52:22.260  3974-3974  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798339942.260764    3974 session_create_implementation_shared.cc:2709] ARCore Feature Additional Cameras and FOV enabled
+2026-12-26 21:52:22.263  3974-3974  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798339942.263815    3974 android_camera.cc:837] [Live DS] [Camera=10; State=CLOSED] Reset cleanly got to CLOSED state.
+2026-12-26 21:52:22.269  3974-3974  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798339942.269308    3974 android_camera.cc:837] [Live DS] [Camera=1; State=CLOSED] Reset cleanly got to CLOSED state.
+2026-12-26 21:52:22.276  3974-3974  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798339942.275787    3974 session_create_implementation_shared.cc:2900] Persistent online recalibration is enabled by Phenotype.
+2026-12-26 21:52:22.285  3974-3974  tflite                  com....core.examples.kotlin.helloar  I  Initialized TensorFlow Lite runtime.
+2026-12-26 21:52:22.295  3974-3974  tflite                  com....core.examples.kotlin.helloar  I  Created TensorFlow Lite XNNPACK delegate for CPU.
+2026-12-26 21:52:22.295  3974-3974  tflite                  com....core.examples.kotlin.helloar  I  Replacing 2 out of 2 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 0 (main).
+2026-12-26 21:52:22.319  3974-3974  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798339942.319616    3974 online_calibration_manager.cc:96] OnlineCalibrationManager: Could not open /data/user/0/com.google.ar.core.examples.kotlin.helloar/cache/arcore-online-recalibration for reading.
+2026-12-26 21:52:22.371  3974-3974  ARCore-ContextUtils     com....core.examples.kotlin.helloar  W  The API key for use with the Google AR service could not be obtained!
+2026-12-26 21:52:22.486  3974-3974  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798339942.486865    3974 session_create_implementation_shared.cc:1354] semantic_segmentation enabled
+2026-12-26 21:52:22.593  3974-3974  Compatibil...geReporter com....core.examples.kotlin.helloar  D  Compat change id reported: 250678880; UID 10193; state: ENABLED
+2026-12-26 21:52:22.593  3974-3974  CameraManagerGlobal     com....core.examples.kotlin.helloar  I  Connecting to camera service
+2026-12-26 21:52:22.672  3974-3974  native                  com....core.examples.kotlin.helloar  E  E0000 00:00:1798339942.671561    3974 session_create_implementation_shared.cc:1475] UNKNOWN: 
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:1475
+                                                                                                    Failed to create java data source utils.
+                                                                                                    ARCoreError: third_party/arcore/ar/infrastructure/android/java_data_source_utils.cc:84
+                                                                                                    getCameraCharacteristics:851: Unable to retrieve camera characteristics for unknown device 0: No such file or directory (-2)
+                                                                                                    === Source Location Trace: ===
+                                                                                                    third_party/arcore/ar/infrastructure/android/jni_util.cc:115
+                                                                                                    third_party/arcore/ar/infrastructure/android/java_data_source_utils.cc:84
+2026-12-26 21:52:22.672  3974-3974  native                  com....core.examples.kotlin.helloar  E  E0000 00:00:1798339942.672227    3974 session_create_implementation_shared.cc:1636] UNKNOWN: 
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:1636
+                                                                                                    Failed to create cameras using image subsystem from java stack.
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:1475
+                                                                                                    Failed to create java data source utils.
+                                                                                                    ARCoreError: third_party/arcore/ar/infrastructure/android/java_data_source_utils.cc:84
+                                                                                                    getCameraCharacteristics:851: Unable to retrieve camera characteristics for unknown device 0: No such file or directory (-2)
+                                                                                                    === Source Location Trace: ===
+                                                                                                    third_party/arcore/ar/infrastructure/android/jni_util.cc:115
+                                                                                                    third_party/arcore/ar/infrastructure/android/java_data_source_utils.cc:84
+                                                                                                    third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:1475
+2026-12-26 21:52:22.721  3974-4051  third_part..._helper.cc com....core.examples.kotlin.helloar  V  ~JniHelper: about to detach thread (Called from line 371).
+2026-12-26 21:52:22.722  3974-4051  third_part..._helper.cc com....core.examples.kotlin.helloar  V  ~JniHelper: detached thread (Called from line 371).
+2026-12-26 21:52:22.723  3974-3974  native                  com....core.examples.kotlin.helloar  E  E0000 00:00:1798339942.723039    3974 error_policy_util.cc:263] 
+                                                                                                    ################ ARCore Native Error ##################
+                                                                                                    BUILD_CHANGELIST:1023806413
+                                                                                                    BUILD_BASELINE_CHANGELIST:1015690538
+                                                                                                    ################### Stack Trace Begin ################
+                                                                                                    ARCoreError: third_party/arcore/ar/infrastructure/android/java_data_source_utils.cc:84	https://cs.corp.google.com/piper///depot/google3/third_party/arcore/ar/infrastructure/android/java_data_source_utils.cc?g=0&l=84
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:1475	https://cs.corp.google.com/piper///depot/google3/third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc?g=0&l=1475
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:1636	https://cs.corp.google.com/piper///depot/google3/third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc?g=0&l=1636
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:3013	https://cs.corp.google.com/piper///depot/google3/third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc?g=0&l=3013
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:3466	https://cs.corp.google.com/piper///depot/google3/third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc?g=0&l=3466
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation.cc:447	https://cs.corp.google.com/piper///depot/google3/third_party/arcore/ar/core/android/implementation/session_create_implementation.cc?g=0&l=447
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation.cc:579	https://cs.corp.google.com/piper///depot/google3/third_party/arcore/ar/core/android/implementation/session_create_implementation.cc?g=0&l=579
+                                                                                                    ################### Stack Trace End #################
+                                                                                                    
+                                                                                                    ################### Undecorated Trace Begin  #################
+                                                                                                    UNKNOWN: 
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation.cc:447
+                                                                                                    
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:3466
+                                                                                                    
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:3013
+                                                                                                    
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:1636
+                                                                                                    Failed to create cameras using image subsystem from java stack.
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:1475
+                                                                                                    Failed to create java data source utils.
+                                                                                                    ARCoreError: third_party/arcore/ar/infrastructure/android/java_data_source_utils.cc:84
+                                                                                                    getCameraCharacteristics:851: Unable to retrieve camera characteristics for unknown device 0: No such file or directory (-2)
+                                                                                                    === Source Location Trace: ===
+                                                                                                    third_party/arcore/ar/infrastructure/android/jni_util.cc:115
+                                                                                                    third_party/arcore/ar/infrastructure/android/java_data_source_utils.cc:84
+                                                                                                    third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:1475
+                                                                                                    third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:1636
+                                                                                                    third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:3013
+                                                                                                    third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:3466
+                                                                                                    third_party/arcore/ar/core/android/implementation/session_create_implementation.cc:447
+                                                                                                    
+                                                                                                    ################### Undecorated Trace End  #################
+2026-12-26 21:52:22.730  3974-3974  HelloArActivity         com....core.examples.kotlin.helloar  E  ARCore threw an exception
+                                                                                                    com.google.ar.core.exceptions.FatalException
+                                                                                                    	at java.lang.reflect.Constructor.newInstance0(Native Method)
+                                                                                                    	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+                                                                                                    	at com.google.ar.core.Session.throwExceptionFromArStatus(Session.java:15)
+                                                                                                    	at com.google.ar.core.Session.nativeCreateSessionAndWrapperWithFeatures(Native Method)
+                                                                                                    	at com.google.ar.core.Session.<init>(Session.java:23)
+                                                                                                    	at com.google.ar.core.examples.kotlin.common.helpers.ARCoreSessionLifecycleHelper.tryCreateSession(ARCoreSessionLifecycleHelper.kt:88)
+                                                                                                    	at com.google.ar.core.examples.kotlin.common.helpers.ARCoreSessionLifecycleHelper.onResume(ARCoreSessionLifecycleHelper.kt:96)
+                                                                                                    	at androidx.lifecycle.FullLifecycleObserverAdapter.onStateChanged(FullLifecycleObserverAdapter.java:42)
+                                                                                                    	at androidx.lifecycle.LifecycleRegistry$ObserverWithState.dispatchEvent(LifecycleRegistry.java:361)
+                                                                                                    	at androidx.lifecycle.LifecycleRegistry.forwardPass(LifecycleRegistry.java:300)
+                                                                                                    	at androidx.lifecycle.LifecycleRegistry.sync(LifecycleRegistry.java:339)
+                                                                                                    	at androidx.lifecycle.LifecycleRegistry.moveToState(LifecycleRegistry.java:145)
+                                                                                                    	at androidx.lifecycle.LifecycleRegistry.handleLifecycleEvent(LifecycleRegistry.java:131)
+                                                                                                    	at androidx.lifecycle.ReportFragment.dispatch(ReportFragment.java:123)
+                                                                                                    	at androidx.lifecycle.ReportFragment.onResume(ReportFragment.java:90)
+                                                                                                    	at android.app.Fragment.performResume(Fragment.java:2556)
+                                                                                                    	at android.app.FragmentManagerImpl.moveToState(FragmentManager.java:1346)
+                                                                                                    	at android.app.FragmentManagerImpl.moveFragmentToExpectedState(FragmentManager.java:1581)
+                                                                                                    	at android.app.FragmentManagerImpl.moveToState(FragmentManager.java:1642)
+                                                                                                    	at android.app.FragmentManagerImpl.dispatchMoveToState(FragmentManager.java:3052)
+                                                                                                    	at android.app.FragmentManagerImpl.dispatchResume(FragmentManager.java:3014)
+                                                                                                    	at android.app.FragmentController.dispatchResume(FragmentController.java:207)
+                                                                                                    	at android.app.Activity.performResume(Activity.java:8767)
+                                                                                                    	at android.app.ActivityThread.performResumeActivity(ActivityThread.java:4952)
+                                                                                                    	at android.app.ActivityThread.handleResumeActivity(ActivityThread.java:4995)
+                                                                                                    	at android.app.servertransaction.ResumeActivityItem.execute(ResumeActivityItem.java:57)
+                                                                                                    	at android.app.servertransaction.ActivityTransactionItem.execute(ActivityTransactionItem.java:45)
+                                                                                                    	at android.app.servertransaction.TransactionExecutor.executeLifecycleState(TransactionExecutor.java:180)
+                                                                                                    	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:98)
+                                                                                                    	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2443)
+                                                                                                    	at android.os.Handler.dispatchMessage(Handler.java:106)
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:205)
+                                                                                                    	at android.os.Looper.loop(Looper.java:294)
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:8177)
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method)
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+                                                                                                    	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+2026-12-26 21:52:22.747  3974-3974  Compatibil...geReporter com....core.examples.kotlin.helloar  D  Compat change id reported: 210923482; UID 10193; state: ENABLED
+2026-12-26 21:52:22.797  3974-3974  Compatibil...geReporter com....core.examples.kotlin.helloar  D  Compat change id reported: 237531167; UID 10193; state: DISABLED
+2026-12-26 21:52:22.800  3974-3974  OpenGLRenderer          com....core.examples.kotlin.helloar  W  Unknown dataspace 0
+2026-12-26 21:52:23.062  3974-4013  OpenGLRenderer          com....core.examples.kotlin.helloar  W  Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+2026-12-26 21:52:23.063  3974-4013  OpenGLRenderer          com....core.examples.kotlin.helloar  W  Failed to initialize 101010-2 format, error = EGL_SUCCESS
+2026-12-26 21:52:23.296  3974-4019  Gralloc4                com....core.examples.kotlin.helloar  I  mapper 4.x is not supported
+2026-12-26 21:52:23.371  3974-4013  OpenGLRenderer          com....core.examples.kotlin.helloar  E  Unable to match the desired swap behavior.
+2026-12-26 21:52:23.522  3974-4019  Compatibil...geReporter com....core.examples.kotlin.helloar  D  Compat change id reported: 247079863; UID 10193; state: ENABLED
+2026-12-26 21:52:23.579  3974-3974  Choreographer           com....core.examples.kotlin.helloar  I  Skipped 41 frames!  The application may be doing too much work on its main thread.
+2026-12-26 21:52:24.193  3974-4124  SurfaceSyncGroup        com....core.examples.kotlin.helloar  E  Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[HelloArActivity]#1) as ready
+2026-12-26 21:52:24.236  3974-4124  SurfaceSyncGroup        com....core.examples.kotlin.helloar  E  Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[HelloArActivity]#2) as ready
+2026-12-26 21:52:24.349  3974-4124  SurfaceSyncGroup        com....core.examples.kotlin.helloar  E  Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(SurfaceView[com.google.ar.core.examples.kotlin.helloar/com.google.ar.core.examples.kotlin.helloar.HelloArActivity]#0) as ready
+2026-12-26 21:52:24.934  3974-4242  InteractionJankMonitor  com....core.examples.kotlin.helloar  D  begin failed due to timeout, CUJ=IME_INSETS_ANIMATION
+2026-12-26 21:52:24.936  3974-4242  Choreographer           com....core.examples.kotlin.helloar  I  Skipped 31 frames!  The application may be doing too much work on its main thread.
+2026-12-26 21:52:29.974  3974-3983  .kotlin.helloar         com....core.examples.kotlin.helloar  I  Background concurrent copying GC freed 176604(6734KB) AllocSpace objects, 4(13MB) LOS objects, 49% free, 4297KB/8595KB, paused 603us,10us total 135.822ms
+2026-12-26 21:52:32.890  3974-4019  BLASTBufferQueue        com....core.examples.kotlin.helloar  E  [SurfaceView[com.google.ar.core.examples.kotlin.helloar/com.google.ar.core.examples.kotlin.helloar.HelloArActivity]#1](f:0,a:0) rejecting buffer:active_size=1080x2400, requested_size=1080x2400 buffer{size=1080x2209 transform=0}
+2026-12-26 21:52:32.909  3974-3974  Choreographer           com....core.examples.kotlin.helloar  I  Skipped 514 frames!  The application may be doing too much work on its main thread.
+2026-12-26 21:52:32.931  3974-4013  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=2342.11ms min=33.40ms max=8711.64ms count=4
+2026-12-26 21:52:33.015  3974-4251  OpenGLRenderer          com....core.examples.kotlin.helloar  I  Davey! duration=8659ms; Flags=0, FrameTimelineVsyncId=16901, IntendedVsync=76273018800, Vsync=76323018798, InputEventId=0, HandleInputStart=76337460681, AnimationStart=76337465745, PerformTraversalsStart=76337470708, DrawStart=84906874678, FrameDeadline=76289685466, FrameInterval=76337410101, FrameStartTime=16666666, SyncQueued=84908187187, SyncStart=84908256892, IssueDrawCommandsStart=84908509987, SwapBuffers=84909910799, FrameCompleted=84932255432, DequeueBufferDuration=12735, QueueBufferDuration=985935, GpuCompleted=84931688842, SwapBuffersCompleted=84932255432, DisplayPresentTime=72904454231359540, CommandSubmissionCompleted=84909910799, 
+2026-12-26 21:52:33.077  3974-4013  OpenGLRenderer          com....core.examples.kotlin.helloar  E  Unable to match the desired swap behavior.
+2026-12-26 21:52:34.284  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.58ms min=1.17ms max=53.82ms count=57
+2026-12-26 21:52:35.302  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=8.35ms min=4.99ms max=17.87ms count=61
+2026-12-26 21:52:36.305  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=6.40ms min=2.23ms max=9.94ms count=58
+2026-12-26 21:52:37.321  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=7.34ms min=2.64ms max=15.98ms count=61
+2026-12-26 21:52:38.327  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=6.84ms min=3.82ms max=17.04ms count=60
+2026-12-26 21:52:39.339  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=8.98ms min=3.15ms max=23.58ms count=59
+2026-12-26 21:52:40.343  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.78ms min=3.87ms max=19.98ms count=60
+2026-12-26 21:52:41.360  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=10.23ms min=3.03ms max=19.54ms count=58
+2026-12-26 21:52:42.394  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=10.14ms min=2.17ms max=36.09ms count=56
+2026-12-26 21:52:43.399  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=10.39ms min=2.39ms max=57.21ms count=53
+2026-12-26 21:52:44.408  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=7.34ms min=1.38ms max=40.37ms count=53
+2026-12-26 21:52:45.416  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.98ms min=4.22ms max=22.79ms count=60
+2026-12-26 21:52:46.422  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=11.25ms min=1.41ms max=23.89ms count=59
+2026-12-26 21:52:47.423  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.55ms min=2.66ms max=22.15ms count=60
+2026-12-26 21:52:48.438  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=8.24ms min=1.62ms max=20.13ms count=60
+2026-12-26 21:52:49.438  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=8.13ms min=2.61ms max=15.33ms count=59
+2026-12-26 21:52:50.438  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.40ms min=2.45ms max=19.71ms count=56
+2026-12-26 21:52:51.469  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=10.03ms min=2.35ms max=23.51ms count=46
+2026-12-26 21:52:52.469  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=10.23ms min=1.88ms max=27.87ms count=50
+2026-12-26 21:52:53.481  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=10.93ms min=3.48ms max=31.60ms count=52
+2026-12-26 21:52:54.499  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=11.33ms min=1.37ms max=27.07ms count=57
+2026-12-26 21:52:55.513  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=10.12ms min=3.11ms max=29.71ms count=57
+2026-12-26 21:52:56.523  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=8.82ms min=2.38ms max=15.90ms count=61
+2026-12-26 21:52:57.524  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=8.05ms min=3.36ms max=15.18ms count=58
+2026-12-26 21:52:58.526  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=8.62ms min=2.46ms max=18.82ms count=58
+2026-12-26 21:52:59.538  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=8.36ms min=1.91ms max=35.68ms count=60
+2026-12-26 21:53:00.555  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=10.33ms min=1.60ms max=26.54ms count=57
+2026-12-26 21:53:01.557  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=8.42ms min=2.74ms max=17.42ms count=60
+2026-12-26 21:53:02.563  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.31ms min=2.22ms max=21.96ms count=59
+2026-12-26 21:53:03.564  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=8.48ms min=3.11ms max=19.49ms count=60
+2026-12-26 21:53:04.576  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=8.01ms min=3.84ms max=15.96ms count=61
+2026-12-26 21:53:05.577  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.79ms min=3.41ms max=22.92ms count=59
+2026-12-26 21:53:06.588  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=8.68ms min=3.04ms max=16.87ms count=60
+2026-12-26 21:53:07.590  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.38ms min=4.02ms max=20.47ms count=59
+2026-12-26 21:53:08.605  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=8.42ms min=2.52ms max=15.97ms count=61
+2026-12-26 21:53:09.606  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.23ms min=1.59ms max=30.98ms count=59
+2026-12-26 21:53:10.609  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=8.65ms min=3.51ms max=17.31ms count=60
+2026-12-26 21:53:11.623  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=7.92ms min=3.00ms max=14.88ms count=61
+2026-12-26 21:53:12.623  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=7.60ms min=2.36ms max=12.92ms count=58
+2026-12-26 21:53:13.626  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=8.51ms min=4.03ms max=18.35ms count=59
+2026-12-26 21:53:14.638  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.01ms min=3.23ms max=21.34ms count=58
+2026-12-26 21:53:15.641  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=8.85ms min=5.66ms max=15.40ms count=60
+2026-12-26 21:53:16.655  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.45ms min=1.87ms max=22.69ms count=59
+2026-12-26 21:53:17.656  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=7.55ms min=1.86ms max=21.54ms count=59
+2026-12-26 21:53:18.673  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=8.01ms min=5.41ms max=13.23ms count=61
+2026-12-26 21:53:19.683  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.26ms min=3.26ms max=19.48ms count=60
+2026-12-26 21:53:20.683  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.42ms min=1.77ms max=23.94ms count=57
+2026-12-26 21:53:21.699  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.23ms min=5.13ms max=20.54ms count=61
+2026-12-26 21:53:22.710  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.05ms min=6.05ms max=14.37ms count=61
+2026-12-26 21:53:23.712  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=8.59ms min=2.47ms max=14.43ms count=59
+2026-12-26 21:53:24.726  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.81ms min=2.73ms max=18.73ms count=60
+2026-12-26 21:53:25.728  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.18ms min=4.43ms max=22.67ms count=58
+2026-12-26 21:53:26.739  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=7.92ms min=1.57ms max=20.89ms count=58
+2026-12-26 21:53:27.763  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=8.06ms min=1.44ms max=14.84ms count=60
+2026-12-26 21:53:28.782  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.26ms min=4.14ms max=14.95ms count=61
+2026-12-26 21:53:29.790  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=8.46ms min=5.38ms max=12.84ms count=61
+2026-12-26 21:53:30.793  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=8.56ms min=4.71ms max=17.14ms count=59
+2026-12-26 21:53:31.796  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.85ms min=4.17ms max=19.56ms count=58
+2026-12-26 21:53:32.814  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.88ms min=5.32ms max=21.28ms count=59
+2026-12-26 21:53:33.827  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.80ms min=3.56ms max=17.02ms count=54
+2026-12-26 21:53:34.855  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.28ms min=3.73ms max=19.65ms count=58
+2026-12-26 21:53:35.859  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=8.57ms min=3.32ms max=16.02ms count=61
+2026-12-26 21:53:36.874  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=8.29ms min=5.48ms max=16.18ms count=61
+2026-12-26 21:53:37.880  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.78ms min=4.04ms max=14.91ms count=60
+2026-12-26 21:53:38.894  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.46ms min=3.46ms max=30.63ms count=58
+2026-12-26 21:53:39.905  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.08ms min=2.61ms max=21.97ms count=59
+2026-12-26 21:53:40.918  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=7.63ms min=3.34ms max=15.07ms count=61
+2026-12-26 21:53:41.934  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=7.72ms min=2.43ms max=11.86ms count=61
+2026-12-26 21:53:42.949  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=6.45ms min=1.00ms max=12.04ms count=61
+2026-12-26 21:53:43.950  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=6.72ms min=3.48ms max=12.32ms count=60
+2026-12-26 21:53:44.961  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=7.07ms min=2.29ms max=16.37ms count=60
+2026-12-26 21:53:45.975  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=9.15ms min=2.34ms max=20.92ms count=60
+2026-12-26 21:53:46.991  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=8.12ms min=4.80ms max=13.84ms count=61
+2026-12-26 21:53:48.003  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=7.55ms min=3.04ms max=13.16ms count=61
+2026-12-26 21:53:49.004  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=6.51ms min=1.96ms max=9.12ms count=60
+2026-12-26 21:53:50.018  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=6.97ms min=4.47ms max=25.36ms count=59
+2026-12-26 21:53:51.033  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=7.28ms min=1.83ms max=14.10ms count=61
+2026-12-26 21:53:52.048  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=4.16ms min=1.21ms max=8.51ms count=61
+2026-12-26 21:53:53.064  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=3.78ms min=0.89ms max=5.86ms count=61
+2026-12-26 21:53:54.069  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=4.85ms min=2.49ms max=8.32ms count=60
+2026-12-26 21:53:55.073  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=4.22ms min=1.94ms max=6.22ms count=60
+2026-12-26 21:53:56.088  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=4.53ms min=2.22ms max=9.16ms count=61
+2026-12-26 21:53:57.099  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=4.28ms min=1.83ms max=9.98ms count=61
+2026-12-26 21:53:58.099  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=3.81ms min=0.90ms max=5.71ms count=60
+2026-12-26 21:53:59.103  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=5.97ms min=1.19ms max=24.71ms count=57
+2026-12-26 21:54:00.105  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=4.89ms min=1.13ms max=15.18ms count=60
+2026-12-26 21:54:01.109  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=4.60ms min=2.04ms max=9.70ms count=60
+2026-12-26 21:54:02.119  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=3.93ms min=1.30ms max=11.80ms count=60
+2026-12-26 21:54:03.119  3974-4019  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=3.74ms min=0.88ms max=9.72ms count=56
+---------------------------- PROCESS STARTED (5016) for package com.google.ar.core.examples.kotlin.helloar ----------------------------
+2026-12-26 21:54:22.146  5016-5016  Compatibil...geReporter com....core.examples.kotlin.helloar  D  Compat change id reported: 242716250; UID 10193; state: ENABLED
+2026-12-26 21:54:22.269  5016-5016  ziparchive              com....core.examples.kotlin.helloar  W  Unable to open '/data/app/~~ion-tbwwUYmI1NBjXfCJBw==/com.google.ar.core.examples.kotlin.helloar-Wa8qySReIzTLnsxt9h3D6Q==/base.dm': No such file or directory
+2026-12-26 21:54:22.269  5016-5016  ziparchive              com....core.examples.kotlin.helloar  W  Unable to open '/data/app/~~ion-tbwwUYmI1NBjXfCJBw==/com.google.ar.core.examples.kotlin.helloar-Wa8qySReIzTLnsxt9h3D6Q==/base.dm': No such file or directory
+2026-12-26 21:54:22.396  5016-5016  nativeloader            com....core.examples.kotlin.helloar  D  Configuring clns-6 for other apk /data/app/~~ion-tbwwUYmI1NBjXfCJBw==/com.google.ar.core.examples.kotlin.helloar-Wa8qySReIzTLnsxt9h3D6Q==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~ion-tbwwUYmI1NBjXfCJBw==/com.google.ar.core.examples.kotlin.helloar-Wa8qySReIzTLnsxt9h3D6Q==/lib/x86_64:/data/app/~~ion-tbwwUYmI1NBjXfCJBw==/com.google.ar.core.examples.kotlin.helloar-Wa8qySReIzTLnsxt9h3D6Q==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.ar.core.examples.kotlin.helloar
+2026-12-26 21:54:22.415  5016-5016  GraphicsEnvironment     com....core.examples.kotlin.helloar  V  Currently set values for:
+2026-12-26 21:54:22.415  5016-5016  GraphicsEnvironment     com....core.examples.kotlin.helloar  V    angle_gl_driver_selection_pkgs=[]
+2026-12-26 21:54:22.415  5016-5016  GraphicsEnvironment     com....core.examples.kotlin.helloar  V    angle_gl_driver_selection_values=[]
+2026-12-26 21:54:22.417  5016-5016  GraphicsEnvironment     com....core.examples.kotlin.helloar  V  ANGLE GameManagerService for com.google.ar.core.examples.kotlin.helloar: false
+2026-12-26 21:54:22.417  5016-5016  GraphicsEnvironment     com....core.examples.kotlin.helloar  V  com.google.ar.core.examples.kotlin.helloar is not listed in per-application setting
+2026-12-26 21:54:22.418  5016-5016  GraphicsEnvironment     com....core.examples.kotlin.helloar  V  Neither updatable production driver nor prerelease driver is supported.
+2026-12-26 21:54:22.451  5016-5039  libEGL                  com....core.examples.kotlin.helloar  D  loaded /vendor/lib64/egl/libEGL_emulation.so
+2026-12-26 21:54:22.457  5016-5039  libEGL                  com....core.examples.kotlin.helloar  D  loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+2026-12-26 21:54:22.464  5016-5039  libEGL                  com....core.examples.kotlin.helloar  D  loaded /vendor/lib64/egl/libGLESv2_emulation.so
+2026-12-26 21:54:22.560  5016-5016  .kotlin.helloar         com....core.examples.kotlin.helloar  W  Accessing hidden method Landroid/view/View;->computeFitSystemWindows(Landroid/graphics/Rect;Landroid/graphics/Rect;)Z (unsupported, reflection, allowed)
+2026-12-26 21:54:22.560  5016-5016  .kotlin.helloar         com....core.examples.kotlin.helloar  W  Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (unsupported, reflection, allowed)
+2026-12-26 21:54:22.703  5016-5016  third_part..._create.cc com....core.examples.kotlin.helloar  I  Entering ArSession_createWithFeaturesAndTrace
+2026-12-26 21:54:22.703  5016-5016  third_part..._create.cc com....core.examples.kotlin.helloar  I  ARCore Version: SDK build name: 1.58
+2026-12-26 21:54:22.716  5016-5016  third_part..._create.cc com....core.examples.kotlin.helloar  I  ARCore Version: APK version code: 263130293 from package com.google.ar.core
+2026-12-26 21:54:22.743  5016-5016  nativeloader            com....core.examples.kotlin.helloar  D  Configuring clns-7 for other apk /data/app/~~kaQOSfQYP-oc0ZGZUrYHsg==/com.google.ar.core-zOpnu35XUG3lOxRcus1n3Q==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~kaQOSfQYP-oc0ZGZUrYHsg==/com.google.ar.core-zOpnu35XUG3lOxRcus1n3Q==/lib/x86_64:/data/app/~~kaQOSfQYP-oc0ZGZUrYHsg==/com.google.ar.core-zOpnu35XUG3lOxRcus1n3Q==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+2026-12-26 21:54:22.766  5016-5016  third_part..._create.cc com....core.examples.kotlin.helloar  I  Dynamite load ok.
+2026-12-26 21:54:22.766  5016-5016  third_part..._client.cc com....core.examples.kotlin.helloar  I  Attempting to load native library arcore_c from package com.google.ar.core
+2026-12-26 21:54:22.830  5016-5016  third_part..._client.cc com....core.examples.kotlin.helloar  I  Dynamite::LoadNativeRemoteLibrary handle=6701140959646723851
+2026-12-26 21:54:22.830  5016-5016  third_part..._create.cc com....core.examples.kotlin.helloar  I  ARCore SDK: dynamite number_of_symbols_loaded=319
+2026-12-26 21:54:22.831  5016-5016  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798340062.831149    5016 session_create_implementation.cc:273] Entering createImplementationWithFeaturesAndSettings. ARCore SDK version: [1.58.262630000].
+2026-12-26 21:54:22.854  5016-5016  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798340062.854835    5016 session_create_implementation.cc:231] AugmentedRegion downsample mode from Phenotype: true
+2026-12-26 21:54:22.866  5016-5045  third_part..._helper.cc com....core.examples.kotlin.helloar  V  JniHelper: attached thread (Called from line 371).
+2026-12-26 21:54:22.924  5016-5016  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798340062.924784    5016 session_create_implementation_shared.cc:2612] min_apk_version_code is: 262630000, phenotype flag of enable_dual_camera_support is: false, phenotype flag of unified_data_source_status is: 2, is_dual_camera_supported based on device profile is: false
+2026-12-26 21:54:22.925  5016-5016  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798340062.925002    5016 session_create_implementation_shared.cc:2623] Settings.camera_stack_option is not specified
+2026-12-26 21:54:22.925  5016-5016  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798340062.925098    5016 session_create_implementation_shared.cc:2696] Datasource will be created with camera_stack_option = kUnifiedMono
+2026-12-26 21:54:22.925  5016-5016  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798340062.925122    5016 android_camera.cc:185] [Live DS] Camera start operation timeout set to 4000 ms.
+2026-12-26 21:54:22.925  5016-5016  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798340062.925317    5016 android_camera.cc:2061] [Live DS] Initializing camera manager.
+2026-12-26 21:54:22.947  5016-5016  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798340062.947920    5016 android_camera.cc:2098] [Live DS] Camera manager initialized successfully with 2 cameras.
+2026-12-26 21:54:22.948  5016-5016  native                  com....core.examples.kotlin.helloar  W  W0000 00:00:1798340062.948206    5016 device_profile_utils.cc:664] No default camera 0 found, live AR sessions may fail.
+2026-12-26 21:54:22.948  5016-5016  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798340062.948262    5016 session_create_implementation_shared.cc:2709] ARCore Feature Additional Cameras and FOV enabled
+2026-12-26 21:54:22.948  5016-5016  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798340062.948676    5016 android_camera.cc:837] [Live DS] [Camera=10; State=CLOSED] Reset cleanly got to CLOSED state.
+2026-12-26 21:54:22.953  5016-5016  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798340062.953370    5016 android_camera.cc:837] [Live DS] [Camera=1; State=CLOSED] Reset cleanly got to CLOSED state.
+2026-12-26 21:54:22.958  5016-5016  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798340062.958835    5016 session_create_implementation_shared.cc:2900] Persistent online recalibration is enabled by Phenotype.
+2026-12-26 21:54:22.965  5016-5016  tflite                  com....core.examples.kotlin.helloar  I  Initialized TensorFlow Lite runtime.
+2026-12-26 21:54:22.966  5016-5016  tflite                  com....core.examples.kotlin.helloar  I  Created TensorFlow Lite XNNPACK delegate for CPU.
+2026-12-26 21:54:22.966  5016-5016  tflite                  com....core.examples.kotlin.helloar  I  Replacing 2 out of 2 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for subgraph 0 (main).
+2026-12-26 21:54:22.971  5016-5016  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798340062.971089    5016 online_calibration_manager.cc:96] OnlineCalibrationManager: Could not open /data/user/0/com.google.ar.core.examples.kotlin.helloar/cache/arcore-online-recalibration for reading.
+2026-12-26 21:54:23.008  5016-5016  ARCore-ContextUtils     com....core.examples.kotlin.helloar  W  The API key for use with the Google AR service could not be obtained!
+2026-12-26 21:54:23.056  5016-5016  native                  com....core.examples.kotlin.helloar  I  I0000 00:00:1798340063.056123    5016 session_create_implementation_shared.cc:1354] semantic_segmentation enabled
+2026-12-26 21:54:23.065  5016-5016  Compatibil...geReporter com....core.examples.kotlin.helloar  D  Compat change id reported: 250678880; UID 10193; state: ENABLED
+2026-12-26 21:54:23.065  5016-5016  CameraManagerGlobal     com....core.examples.kotlin.helloar  I  Connecting to camera service
+2026-12-26 21:54:23.071  5016-5016  native                  com....core.examples.kotlin.helloar  E  E0000 00:00:1798340063.071735    5016 session_create_implementation_shared.cc:1475] UNKNOWN: 
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:1475
+                                                                                                    Failed to create java data source utils.
+                                                                                                    ARCoreError: third_party/arcore/ar/infrastructure/android/java_data_source_utils.cc:84
+                                                                                                    getCameraCharacteristics:851: Unable to retrieve camera characteristics for unknown device 0: No such file or directory (-2)
+                                                                                                    === Source Location Trace: === 
+                                                                                                    third_party/arcore/ar/infrastructure/android/jni_util.cc:115
+                                                                                                    third_party/arcore/ar/infrastructure/android/java_data_source_utils.cc:84
+2026-12-26 21:54:23.071  5016-5016  native                  com....core.examples.kotlin.helloar  E  E0000 00:00:1798340063.071857    5016 session_create_implementation_shared.cc:1636] UNKNOWN: 
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:1636
+                                                                                                    Failed to create cameras using image subsystem from java stack.
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:1475
+                                                                                                    Failed to create java data source utils.
+                                                                                                    ARCoreError: third_party/arcore/ar/infrastructure/android/java_data_source_utils.cc:84
+                                                                                                    getCameraCharacteristics:851: Unable to retrieve camera characteristics for unknown device 0: No such file or directory (-2)
+                                                                                                    === Source Location Trace: === 
+                                                                                                    third_party/arcore/ar/infrastructure/android/jni_util.cc:115
+                                                                                                    third_party/arcore/ar/infrastructure/android/java_data_source_utils.cc:84
+                                                                                                    third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:1475
+2026-12-26 21:54:23.078  5016-5045  third_part..._helper.cc com....core.examples.kotlin.helloar  V  ~JniHelper: about to detach thread (Called from line 371).
+2026-12-26 21:54:23.078  5016-5045  third_part..._helper.cc com....core.examples.kotlin.helloar  V  ~JniHelper: detached thread (Called from line 371).
+2026-12-26 21:54:23.080  5016-5016  native                  com....core.examples.kotlin.helloar  E  E0000 00:00:1798340063.080018    5016 error_policy_util.cc:263] 
+                                                                                                    ################ ARCore Native Error ##################
+                                                                                                    BUILD_CHANGELIST:1023806413
+                                                                                                    BUILD_BASELINE_CHANGELIST:1015690538
+                                                                                                    ################### Stack Trace Begin ################
+                                                                                                    ARCoreError: third_party/arcore/ar/infrastructure/android/java_data_source_utils.cc:84	https://cs.corp.google.com/piper///depot/google3/third_party/arcore/ar/infrastructure/android/java_data_source_utils.cc?g=0&l=84
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:1475	https://cs.corp.google.com/piper///depot/google3/third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc?g=0&l=1475
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:1636	https://cs.corp.google.com/piper///depot/google3/third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc?g=0&l=1636
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:3013	https://cs.corp.google.com/piper///depot/google3/third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc?g=0&l=3013
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:3466	https://cs.corp.google.com/piper///depot/google3/third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc?g=0&l=3466
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation.cc:447	https://cs.corp.google.com/piper///depot/google3/third_party/arcore/ar/core/android/implementation/session_create_implementation.cc?g=0&l=447
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation.cc:579	https://cs.corp.google.com/piper///depot/google3/third_party/arcore/ar/core/android/implementation/session_create_implementation.cc?g=0&l=579
+                                                                                                    ################### Stack Trace End #################
+                                                                                                    
+                                                                                                    ################### Undecorated Trace Begin  #################
+                                                                                                    UNKNOWN: 
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation.cc:447
+                                                                                                    
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:3466
+                                                                                                    
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:3013
+                                                                                                    
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:1636
+                                                                                                    Failed to create cameras using image subsystem from java stack.
+                                                                                                    ARCoreError: third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:1475
+                                                                                                    Failed to create java data source utils.
+                                                                                                    ARCoreError: third_party/arcore/ar/infrastructure/android/java_data_source_utils.cc:84
+                                                                                                    getCameraCharacteristics:851: Unable to retrieve camera characteristics for unknown device 0: No such file or directory (-2)
+                                                                                                    === Source Location Trace: === 
+                                                                                                    third_party/arcore/ar/infrastructure/android/jni_util.cc:115
+                                                                                                    third_party/arcore/ar/infrastructure/android/java_data_source_utils.cc:84
+                                                                                                    third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:1475
+                                                                                                    third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:1636
+                                                                                                    third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:3013
+                                                                                                    third_party/arcore/ar/core/android/implementation/session_create_implementation_shared.cc:3466
+                                                                                                    third_party/arcore/ar/core/android/implementation/session_create_implementation.cc:447
+                                                                                                    
+                                                                                                    ################### Undecorated Trace End  #################
+2026-12-26 21:54:23.085  5016-5016  HelloArActivity         com....core.examples.kotlin.helloar  E  ARCore threw an exception
+                                                                                                    com.google.ar.core.exceptions.FatalException
+                                                                                                    	at java.lang.reflect.Constructor.newInstance0(Native Method)
+                                                                                                    	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+                                                                                                    	at com.google.ar.core.Session.throwExceptionFromArStatus(Session.java:15)
+                                                                                                    	at com.google.ar.core.Session.nativeCreateSessionAndWrapperWithFeatures(Native Method)
+                                                                                                    	at com.google.ar.core.Session.<init>(Session.java:23)
+                                                                                                    	at com.google.ar.core.examples.kotlin.common.helpers.ARCoreSessionLifecycleHelper.tryCreateSession(ARCoreSessionLifecycleHelper.kt:88)
+                                                                                                    	at com.google.ar.core.examples.kotlin.common.helpers.ARCoreSessionLifecycleHelper.onResume(ARCoreSessionLifecycleHelper.kt:96)
+                                                                                                    	at androidx.lifecycle.FullLifecycleObserverAdapter.onStateChanged(FullLifecycleObserverAdapter.java:42)
+                                                                                                    	at androidx.lifecycle.LifecycleRegistry$ObserverWithState.dispatchEvent(LifecycleRegistry.java:361)
+                                                                                                    	at androidx.lifecycle.LifecycleRegistry.forwardPass(LifecycleRegistry.java:300)
+                                                                                                    	at androidx.lifecycle.LifecycleRegistry.sync(LifecycleRegistry.java:339)
+                                                                                                    	at androidx.lifecycle.LifecycleRegistry.moveToState(LifecycleRegistry.java:145)
+                                                                                                    	at androidx.lifecycle.LifecycleRegistry.handleLifecycleEvent(LifecycleRegistry.java:131)
+                                                                                                    	at androidx.lifecycle.ReportFragment.dispatch(ReportFragment.java:123)
+                                                                                                    	at androidx.lifecycle.ReportFragment.onResume(ReportFragment.java:90)
+                                                                                                    	at android.app.Fragment.performResume(Fragment.java:2556)
+                                                                                                    	at android.app.FragmentManagerImpl.moveToState(FragmentManager.java:1346)
+                                                                                                    	at android.app.FragmentManagerImpl.moveFragmentToExpectedState(FragmentManager.java:1581)
+                                                                                                    	at android.app.FragmentManagerImpl.moveToState(FragmentManager.java:1642)
+                                                                                                    	at android.app.FragmentManagerImpl.dispatchMoveToState(FragmentManager.java:3052)
+                                                                                                    	at android.app.FragmentManagerImpl.dispatchResume(FragmentManager.java:3014)
+                                                                                                    	at android.app.FragmentController.dispatchResume(FragmentController.java:207)
+                                                                                                    	at android.app.Activity.performResume(Activity.java:8767)
+                                                                                                    	at android.app.ActivityThread.performResumeActivity(ActivityThread.java:4952)
+                                                                                                    	at android.app.ActivityThread.handleResumeActivity(ActivityThread.java:4995)
+                                                                                                    	at android.app.servertransaction.ResumeActivityItem.execute(ResumeActivityItem.java:57)
+                                                                                                    	at android.app.servertransaction.ActivityTransactionItem.execute(ActivityTransactionItem.java:45)
+                                                                                                    	at android.app.servertransaction.TransactionExecutor.executeLifecycleState(TransactionExecutor.java:180)
+                                                                                                    	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:98)
+                                                                                                    	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2443)
+                                                                                                    	at android.os.Handler.dispatchMessage(Handler.java:106)
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:205)
+                                                                                                    	at android.os.Looper.loop(Looper.java:294)
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:8177)
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method)
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+                                                                                                    	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+2026-12-26 21:54:23.095  5016-5016  Compatibil...geReporter com....core.examples.kotlin.helloar  D  Compat change id reported: 210923482; UID 10193; state: ENABLED
+2026-12-26 21:54:23.123  5016-5016  Compatibil...geReporter com....core.examples.kotlin.helloar  D  Compat change id reported: 237531167; UID 10193; state: DISABLED
+2026-12-26 21:54:23.129  5016-5016  OpenGLRenderer          com....core.examples.kotlin.helloar  W  Unknown dataspace 0
+2026-12-26 21:54:23.206  5016-5037  OpenGLRenderer          com....core.examples.kotlin.helloar  W  Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+2026-12-26 21:54:23.206  5016-5037  OpenGLRenderer          com....core.examples.kotlin.helloar  W  Failed to initialize 101010-2 format, error = EGL_SUCCESS
+2026-12-26 21:54:23.272  5016-5040  Gralloc4                com....core.examples.kotlin.helloar  I  mapper 4.x is not supported
+2026-12-26 21:54:23.306  5016-5037  OpenGLRenderer          com....core.examples.kotlin.helloar  E  Unable to match the desired swap behavior.
+2026-12-26 21:54:23.354  5016-5040  Compatibil...geReporter com....core.examples.kotlin.helloar  D  Compat change id reported: 247079863; UID 10193; state: ENABLED
+2026-12-26 21:54:24.269  5016-5054  SurfaceSyncGroup        com....core.examples.kotlin.helloar  E  Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[HelloArActivity]#1) as ready
+2026-12-26 21:54:24.270  5016-5054  SurfaceSyncGroup        com....core.examples.kotlin.helloar  E  Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[HelloArActivity]#2) as ready
+2026-12-26 21:54:24.271  5016-5054  SurfaceSyncGroup        com....core.examples.kotlin.helloar  E  Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(SurfaceView[com.google.ar.core.examples.kotlin.helloar/com.google.ar.core.examples.kotlin.helloar.HelloArActivity]#0) as ready
+2026-12-26 21:54:24.479  5016-5037  OpenGLRenderer          com....core.examples.kotlin.helloar  E  Unable to match the desired swap behavior.
+2026-12-26 21:54:28.504  5016-5040  BLASTBufferQueue        com....core.examples.kotlin.helloar  E  [SurfaceView[com.google.ar.core.examples.kotlin.helloar/com.google.ar.core.examples.kotlin.helloar.HelloArActivity]#1](f:0,a:0) rejecting buffer:active_size=1080x2272, requested_size=1080x2272 buffer{size=1080x2209 transform=0}
+2026-12-26 21:54:28.540  5016-5016  Choreographer           com....core.examples.kotlin.helloar  I  Skipped 253 frames!  The application may be doing too much work on its main thread.
+2026-12-26 21:54:28.697  5016-5033  OpenGLRenderer          com....core.examples.kotlin.helloar  I  Davey! duration=4365ms; Flags=0, FrameTimelineVsyncId=56878, IntendedVsync=196306347332, Vsync=196306347332, InputEventId=0, HandleInputStart=196320669570, AnimationStart=196320677516, PerformTraversalsStart=196320686706, DrawStart=200535977040, FrameDeadline=196323013998, FrameInterval=196320606779, FrameStartTime=16666666, SyncQueued=200537704844, SyncStart=200539370632, IssueDrawCommandsStart=200539585124, SwapBuffers=200540776865, FrameCompleted=200673065471, DequeueBufferDuration=43718889, QueueBufferDuration=380514, GpuCompleted=200670804398, SwapBuffersCompleted=200673065471, DisplayPresentTime=72904454231884001, CommandSubmissionCompleted=200540776865, 
+2026-12-26 21:54:29.899  5016-5040  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=4.68ms min=1.98ms max=25.31ms count=59
+2026-12-26 21:54:30.901  5016-5040  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=4.18ms min=2.19ms max=6.14ms count=60
+2026-12-26 21:54:31.918  5016-5040  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=4.32ms min=1.68ms max=8.51ms count=61
+11_Error_ARCore2026-12-26 21:54:32.936  5016-5040  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=4.26ms min=2.03ms max=7.97ms count=61
+2026-12-26 21:54:33.951  5016-5040  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=4.18ms min=1.66ms max=7.68ms count=61
+2026-12-26 21:54:34.967  5016-5040  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=4.25ms min=1.57ms max=7.05ms count=61
+2026-12-26 21:54:35.986  5016-5040  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=4.27ms min=2.26ms max=6.78ms count=61
+2026-12-26 21:54:36.998  5016-5040  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=4.15ms min=1.35ms max=6.88ms count=61
+2026-12-26 21:54:37.998  5016-5040  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=4.37ms min=1.27ms max=7.51ms count=60
+2026-12-26 21:54:38.999  5016-5040  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=4.62ms min=3.13ms max=7.26ms count=60
+2026-12-26 21:54:40.000  5016-5040  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=4.27ms min=1.65ms max=7.29ms count=60
+2026-12-26 21:54:41.020  5016-5040  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=4.31ms min=1.69ms max=8.86ms count=61
+2026-12-26 21:54:42.035  5016-5040  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=4.37ms min=1.94ms max=8.11ms count=61
+2026-12-26 21:54:43.049  5016-5040  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=4.31ms min=1.51ms max=7.64ms count=61
+2026-12-26 21:54:44.063  5016-5040  EGL_emulation           com....core.examples.kotlin.helloar  D  app_time_stats: avg=4.08ms min=2.05ms max=6.95ms count=61
+---------------------------- PROCESS ENDED (5016) for package com.google.ar.core.examples.kotlin.helloar ----------------------------

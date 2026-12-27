@@ -1,0 +1,26 @@
+# Android Studio
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+**/build/
+
+# Configuracion local
+local.properties
+.kotlin/
+.cxx/
+.externalNativeBuild/
+
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.db
+
+# Claves privadas
+*.jks
+*.keystore
+
+# APK de entrega
+!APK/
+!APK/*.apk
